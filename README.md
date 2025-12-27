@@ -6,8 +6,8 @@
 The goal of this project is to predict taxi-out times for Newark Liberty International Airport (EWR). This project uses supervised learning because every flight has a labeled outcome of taxi-out time that I looked to predict.
 ## Overview of Repository
 The following provides a brief overview of the contents of each file in this repository.
-- **Jupyter Notebook:** The bulk of the project code. Here, data was prepared, modeled, and evaluated.
-- **Word Document:** Paper explaining my project in more detail, including a thorough look at research that has been done in predicting taxi-out time at other airports.
+- [Jupyter Notebook](https://github.com/sriyavemuri/predicting-taxi-out-at-ewr/blob/c5969a3303c2df82497668a96cd5f45c777d96ed/Summary%20of%20Data%20Predicting%20Taxi-Out%20Times%20at%20EWR.ipynb): The bulk of the project code. Here, data was prepared, modeled, and evaluated.
+- [Word Document](https://github.com/sriyavemuri/predicting-taxi-out-at-ewr/blob/c5969a3303c2df82497668a96cd5f45c777d96ed/Predicting%20Taxi-Out%20Times%20at%20EWR%20-%20Document.docx): Paper explaining my project in more detail, including a thorough look at research that has been done in predicting taxi-out time at other airports.
 ## Data Used
 The datasets used were
 - Flight Data Airline On-Time Performance Data (1987-Present) from the U.S. Department of Transportation Bureau of Transportation Statistics (BTS) for EWR
