@@ -1,4 +1,7 @@
-![Plane taxiing at EWR](https://www.newarkairport.com/static/EWR/image/ewr-airlines_2.jpg)
+<div align="center">
+  <img src="https://www.newarkairport.com/static/EWR/image/ewr-airlines_2.jpg" />
+</div>
+
 # Predicting Taxi-Out Times at EWR Airport
 The goal of this project is to predict taxi-out times for Newark Liberty International Airport (EWR). This project uses supervised learning because every flight has a labeled outcome of taxi-out time that I looked to predict.
 ## Overview of Repository
