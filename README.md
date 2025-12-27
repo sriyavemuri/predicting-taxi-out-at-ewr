@@ -5,7 +5,6 @@ The goal of this project is to predict taxi-out times for Newark Liberty Interna
 The following provides a brief overview of the contents of each file in this repository.
 - **Jupyter Notebook:** The bulk of the project code. Here, data was prepared, modeled, and evaluated.
 - **Word Document:** Paper explaining my project in more detail, including a thorough look at research that has been done in predicting taxi-out time at other airports.
-- **Video:** A small video walking through the entirety of my project, including the results and evaluation of my models.
 ## Data Used
 - Flight Data Airline On-Time Performance Data (1987-Present) from the U.S. Department of Transportation Bureau of Transportation Statistics (BTS) for EWR
 - U.S. National Oceanic and Atmospheric Administration’s (NOAA) National Centers for Environmental Information – Integrated Surface Database (ISD) for EWR
