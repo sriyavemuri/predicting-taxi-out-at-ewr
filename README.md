@@ -21,15 +21,14 @@ The three models used were Linear Regression (baseline), elastic net, and random
 ## Results
 
 <div> 
-  ![Linear Regression Results](https://github.com/sriyavemuri/predicting-taxi-out-at-ewr/raw/main/readme-results/linear_regression.png) 
-  ![Elastic Net Results](https://github.com/sriyavemuri/predicting-taxi-out-at-ewr/raw/main/readme-results/elastic_net.png)
-  ![Random Forest Results](https://github.com/sriyavemuri/predicting-taxi-out-at-ewr/raw/main/readme-results/random_forest.png) 
+  <img src="https://github.com/sriyavemuri/predicting-taxi-out-at-ewr/raw/main/readme-results/linear_regression.png" alt="Linear Regression Results" />
+  <img src="https://github.com/sriyavemuri/predicting-taxi-out-at-ewr/raw/main/readme-results/elastic_net.png" alt="Elastic Net Results" />
+  <img src="https://github.com/sriyavemuri/predicting-taxi-out-at-ewr/raw/main/readme-results/random_forest.png" alt="Random Forest Results" />
 </div>
 
 <br />
-<p>
-The Linear Regression and Elastic Net models demonstrated strong generalization and overall performance. In contrast, the Random Forest model exhibited overfitting, despite having the highest percent of predictions within ±5 minutes. My results align with the results I encountered during my research, where the Linear Regression model was generally considered the best model for predicting taxi-out time at most airports, though complex models had a higher percentage of predictions within ±5 minutes.
-</p>
+<p> The Linear Regression and Elastic Net models demonstrated strong generalization and overall performance. In contrast, the Random Forest model exhibited overfitting, despite having the highest percent of predictions within ±5 minutes. </p>
+<p>My results align with the results I encountered during my research, where the Linear Regression model was generally considered the best model for predicting taxi-out time at most airports, though complex models had a higher percentage of predictions within ±5 minutes.</p>
 
 ## Limitations
 I was limited by the nature of publicly accessible data, which resulted in the use of only 24 features. The models suggest that the most important of these features were those that had to do with the time of day and the congestion. My results could be more fine-tuned to create more accurate models overall by using of data that takes other secured, private information into account, such as a flight’s starting gate position and specific runway assignment.
