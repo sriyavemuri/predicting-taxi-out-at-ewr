@@ -14,7 +14,7 @@ The simpler models held up best on new data. Random Forest scored best on the tr
 | Elastic Net | 8.89 | **13.44** | 39.4% |
 | Random Forest | **8.84** | 13.97 | **44.6%** |
 
-Before testing, I set criteria Random Forest had to meet to justify its extra complexity over the baseline:
+Before testing, I set criteria Random Forest had to meet to justify its extra complexity over the baseline.
 
 | Criterion | Target | Result |
 | --- | --- | --- |
@@ -37,7 +37,7 @@ Random Forest met only one of the three criteria and overfit the training data (
 
 I cleaned and merged the two datasets so that each flight has its weather conditions. I also engineered 24 features, including rolling congestion measures. Congestion baselines were computed from the training data only, to avoid leaking test data into the model.
 
-The data is split by date, so the models are always tested on later flights than they were trained on:
+The data is split by date, so the models are always tested on later flights than they were trained on.
 
 - **Training:** July 1 to 24, 2024
 - **Validation:** July 25 to 31, 2024
@@ -50,7 +50,7 @@ The data is split by date, so the models are always tested on later flights than
 
 ## Why EWR?
 
-EWR is one of the busiest airports in the country and is known for delays, so better taxi-out predictions could help airlines and the airport plan ground operations. It's also personal: EWR was the closest airport to me growing up, and I watched planes take off over my school.
+EWR is one of the busiest airports in the country and is known for delays, so better taxi-out predictions could help airlines and the airport plan ground operations. It's also personal. EWR was the closest airport to me growing up, and I watched planes take off over my school.
 
 ## Limitations
 
@@ -58,7 +58,7 @@ Public data limited the model to 24 features. The most important were time of da
 
 ## Files
 
-- [`Summary of Data Predicting Taxi-Out Times at EWR.ipynb`](Summary%20of%20Data%20Predicting%20Taxi-Out%20Times%20at%20EWR.ipynb): data preparation, modeling, and evaluation
-- [`Predicting Taxi-Out Times at EWR - Document.docx`](Predicting%20Taxi-Out%20Times%20at%20EWR%20-%20Document.docx): full write-up, including a review of research on taxi-out prediction at other airports
+- [`Summary of Data Predicting Taxi-Out Times at EWR.ipynb`](Summary%20of%20Data%20Predicting%20Taxi-Out%20Times%20at%20EWR.ipynb) covers data preparation, modeling, and evaluation
+- [`Predicting Taxi-Out Times at EWR - Document.docx`](Predicting%20Taxi-Out%20Times%20at%20EWR%20-%20Document.docx) is the full write-up, including a review of research on taxi-out prediction at other airports
 
 **Tools:** Python, pandas, NumPy, scikit-learn, matplotlib, Jupyter Notebook
